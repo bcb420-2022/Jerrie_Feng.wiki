@@ -19,7 +19,7 @@ Date started: 2022-01-10; completed: 2022-01-10
 
 ## Conclusion and outlook
 - This task helped me get familiar Docker and R.
-- Next steps are to continue to get more familiar with Docker. 
+- Next steps are to get more familiar with Docker going through materials in Quercus.
 
 ## Reference
 - https://bcb420-2022.github.io/R_basics/
