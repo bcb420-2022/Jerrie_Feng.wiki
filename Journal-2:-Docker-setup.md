@@ -22,3 +22,5 @@ Date started: 2022-01-10; completed: 2022-01-10
 - Next steps are to continue to get more familiar with Docker. 
 
 ## Reference
+- https://bcb420-2022.github.io/R_basics/
+- https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
