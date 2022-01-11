@@ -13,7 +13,7 @@ Date started: 2022-01-10; completed: 2022-01-11
 * Create new journal page to document the account set up.
 
 == Result == 
-* Read the Account setup page & Course set up pages on Github. Also read [https://bcb420-2022.github.io/General_course_prep/wiki.html#overview General Course prep] page that was given.
+* Read the Account setup page & Course set up pages on Quercus. Also read [https://bcb420-2022.github.io/General_course_prep/wiki.html#overview General Course prep] page that was given.
 * Once accepted/approved to the Github bcb420-2022 organization, I edited my wiki page and added this journal. Also added my link to the main Student Wiki page. 
 * Note: had trouble adding the 'CC-BY' because the given 'Home' page was a Markdown page. Therefore I had to find another way to add the CC license. <ref>https://gist.github.com/lukas-h/2a5d00690736b4c3a7ba</ref>
 * Task completed.
