@@ -26,4 +26,4 @@ Date started: 2022-01-10; completed: 2022-01-11
 <references />
 
 
-[cc-by]: http://creativecommons.org/licenses/by/4.0/
+
