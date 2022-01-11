@@ -6,8 +6,7 @@ Welcome to the Jerrie_Feng wiki!
 
 
 ## Journals :
-- [[User:/Journal]]
-- [[Docker setup]]
+- 
 
 ## Insights : 
 - 
