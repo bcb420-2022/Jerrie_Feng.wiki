@@ -1,4 +1,4 @@
-Welcome to the Jerrie_Feng wiki!
+Welcome to the Jerrie_Feng wiki! 👋
 
 - Programs: BCB Specialist, Visual Studies minor
 - Year: 4th
