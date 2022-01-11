@@ -13,4 +13,4 @@ Welcome to the Jerrie_Feng wiki!
 
 References
 
-[![CC BY 4.0][cc-by-image]][cc-by]
+[cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
