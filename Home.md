@@ -7,6 +7,8 @@ Welcome to the Jerrie_Feng wiki!
 
 ## Journals :
 - [Journal 1: Account Setup](https://github.com/bcb420-2022/Jerrie_Feng/wiki/Journal-1:-Account-setup)
+- [Journal 2: Docker Setup](https://github.com/bcb420-2022/Jerrie_Feng/wiki/Journal-2:-Docker-setup)
+
 
 ## Insights : 
 - 
