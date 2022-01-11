@@ -15,7 +15,7 @@ Date started: 2022-01-10; completed: 2022-01-10
 - Note: Issues with installation, had to change authorization in BIOs for cpu virtualization. Also had to enable Hyper-V on 'windows features'. Also had to download Linux kernel update package (WSL2). 
 - Once Docker worked, I created the image/container. 
 - Then I followed the tasks on [Rstudio basics](https://bcb420-2022.github.io/R_basics/). 
-- Here is the task of creating the first notebook: 
+- Here is the task of creating the first notebook: https://github.com/bcb420-2022/Jerrie_Feng/blob/main/first_notebook.Rmd
 
 ## Conclusion and outlook
 - This task helped me get familiar Docker and R.
