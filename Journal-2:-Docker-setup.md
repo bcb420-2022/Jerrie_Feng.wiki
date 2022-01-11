@@ -24,3 +24,6 @@ Date started: 2022-01-10; completed: 2022-01-10
 ## Reference
 - https://bcb420-2022.github.io/R_basics/
 - https://hub.docker.com/repository/docker/risserlin/bcb420-base-image
+
+
+[![License: CC BY 4.0](https://licensebuttons.net/l/by/4.0/80x15.png)](https://creativecommons.org/licenses/by/4.0/)
