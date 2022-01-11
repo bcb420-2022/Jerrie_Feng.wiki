@@ -3,8 +3,7 @@
 # Set up your Student Wiki Page and add course journal. 
 # Add links to main [https://github.com/bcb420-2022/Student_Wiki/wiki Student Wiki page]. 
 
-Time estimated: 2 h; taken 2 h;
-
+Time estimated: 2 h; taken 2 h; <br>
 Date started: 2022-01-10; completed: 2022-01-11
 
 == Procedure ==
@@ -16,16 +15,16 @@ Date started: 2022-01-10; completed: 2022-01-11
 == Result == 
 * Read the Account setup page & Course set up pages on Github. Also read [https://bcb420-2022.github.io/General_course_prep/wiki.html#overview General Course prep] page that was given.
 * Once accepted/approved to the Github bcb420-2022 organization, I edited my wiki page and added this journal. Also added my link to the main Student Wiki page. 
-* Note: had trouble adding the 'CC-BY' because the given 'Home' page was a Markdown page. Therefore I had to find another way to add the CC license. 
+* Note: had trouble adding the 'CC-BY' because the given 'Home' page was a Markdown page. Therefore I had to find another way to add the CC license. <ref>https://github.com/idleberg/Creative-Commons-Markdown/</ref>
 * Task completed.
 
 == Conclusion and outlook ==
-Edit mode used to create this page is Markdown, wiki syntax page was used as reference: https://en.wikipedia.org/wiki/Markdown#GitHub_Flavored_Markdown
-Wish to explore other was to edit the wiki page, wish to add colors to decorate the page. (Currently exploring this issue on https://stackoverflow.com/questions/35465557/how-to-apply-color-in-markdown)
-Overall creation was quite successful.
+* This task helped me get familiar with the Github bcb420-2022 organization and on how to edit the wiki pages. 
+* Next steps would be to install Docker.
 
 == Reference ==
+<references />
 
 
-{{CC-BY}}
+
 
