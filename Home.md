@@ -11,7 +11,7 @@ Welcome to the Jerrie_Feng wiki! 👋
 
 
 ## Assignments :
-- [https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A1_BCB420.html Assignment 1] : Data set selection and initial Processing
+- [https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A1_BCB420.html Assignment_1] : Data set selection and initial Processing
 
 
 
