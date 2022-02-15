@@ -11,7 +11,7 @@ Welcome to the Jerrie_Feng wiki! 👋
 
 
 ## Assignments :
-- 
+- [Assignment 1: Data set selection and initial Processing]
 
 
 
