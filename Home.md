@@ -8,7 +8,7 @@ Welcome to the Jerrie_Feng wiki! 👋
 ## Journals :
 - [Journal 1: Account Setup](https://github.com/bcb420-2022/Jerrie_Feng/wiki/Journal-1:-Account-setup)
 - [Journal 2: Docker Setup](https://github.com/bcb420-2022/Jerrie_Feng/wiki/Journal-2:-Docker-setup)
-
+- [Journal 3: Assignment 1](https://github.com/bcb420-2022/Jerrie_Feng/wiki/Journal-3:-Assignment-1)
 
 ## Assignments :
 - [Assignment 1](https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A1_BCB420.html) : Data set selection and initial Processing
