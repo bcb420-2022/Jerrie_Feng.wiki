@@ -2,8 +2,8 @@
 * Perform a GSEA preranked analysis using the parameters given on Quercus
 * Answer Quercus questions on results
 
-Progress
-* Installed GSEA 
+# Progress
+* Install GSEA 
 * Used lecture code to download March 2022 data from baderlab genesets
 * Used the [file](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk) and baderlab geneset (gotten March 2022 with lecture code) with parameters of geneset size of 15-200, and gene set permutation.
 
