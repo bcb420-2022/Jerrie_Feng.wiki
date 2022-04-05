@@ -18,5 +18,6 @@ Welcome to the Jerrie_Feng wiki! 👋
 ## Assignments :
 - [Assignment 1](https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A1_BCB420.html) : Data set selection and initial Processing
 - [Assignment 2](https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A2_jerriefeng.html) : Differential Gene expression and Preliminary ORA
+- [Assignment 3](https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A3_JerrieFeng.html) : Dataset pathway and Network Analysis
 
 
