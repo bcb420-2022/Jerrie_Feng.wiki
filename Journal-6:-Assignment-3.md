@@ -22,7 +22,7 @@ Recap previous assignments and take the ranked data created in Assignment 2 to p
    * Comparing the threshold methods from A2 to the results from the enrichment, I saw that the results had some correlation but were not identical top hits.
    * The threshold methods (A2) gave very general results. So although the results from A3 aren't identical to the A2 ones, they can fall under the broad categories gotten from A2. 
    * For example, we see that "immune cytotoxicity immunity" from the enrichment results fall under the "immune system" results in threshold analysis. 
-   * For more details: A3 file
+   * For more details: [A3 file](https://github.com/bcb420-2022/Jerrie_Feng/blob/main/A3_JerrieFeng.Rmd)
 
 * Visualize your Gene set Enrichment Analysis in Cytoscape
    * For annotation, I first used the default MCL cluster algorithm. But because there was so many nodes/edges and the information was all cluttered, I altered it to make it more legible. I added themes and moved some nodes to make others visible. I then further chose a specific pathway to get a more in-depth visual/interpretation as the original was too cluttered. 
